@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .st{
+            color:rgb(122, 0, 67);
+            position:static;
+            border: 2px solid red;
+            left: 45px;
+        }
+        .fp{
+            position:fixed;
+            color:blue;
+            left: 0;
+            border: 2px solid blue;
+        }
+        .stickyp{
+            position:sticky;
+            color:blueviolet;
+          
+            border:2px solid green;
+           top: 0;
+        }
+        .rp{
+            /* position: relative; */
+            border:2px solid red;
+            position: relative;
+            margin-top: 10px;
+            height: 100px;
+            background-color: aqua;
+        }
+        .ab{
+            position:absolute;
+            border:4px solid green;
+            background-color: rgb(226, 168, 43);
+            margin-top: -145px;
+        }
+
+        .main{
+            width: 30%;
+            height: 100px;
+            background-color: red;
+            position: relative;
+        }
+
+        .sub{
+            background-color: aqua;
+            width: 50px;
+            left: 30px;
+            position: absolute;
+        }
+    </style>
+</body>
+<div class="st">
+    <h1>Static Position</h1>
+</div>
+
+<div class="fp">
+<h1>Fixed Position</h1>
+</div>
+<div class="stickyp">
+    <h1>Sticky Position</h1>
+
+</div>
+<p style="padding-bottom:1000px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel beatae quis nostrum dolorem doloremque nobis obcaecati, ullam dolore cum sint facilis non sequi minus quas iure ea, debitis, culpa iusto.</p>
+
+<h1>Relative Position</h1>
+<div class ="rp">
+
+    <p>This is a relative positioned element.</p>
+</div>
+  <h1>Absolute Position</h1>
+<div class="ab">
+    <h1>This is absolute position</h1>
+  
+</div>
+
+<div class="main">
+    <div class="sub">
+        <h1>hello</h1>
+    </div>
+</div>
+</html>
