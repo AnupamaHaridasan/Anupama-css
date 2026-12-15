@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .layout{
+            display: grid;
+            grid-template-rows: repeat(3,150px);
+            grid-template-areas: 
+                              "Header Header Header"
+                              "content art sidebar"
+                              "footer footer footer";
+            gap: 10px;
+            
+        }
+     .Header{
+        grid-area: Header;
+        background: purple;
+        color: white;
+     }
+     .sidebar{
+        grid-area: sidebar;
+        background: red;
+        color: white;
+     }
+     .content{
+        grid-area: content;
+        background: red;
+        color: white;
+     }
+     .footer{
+        grid-area: footer;
+        background:purple;
+        color: white;
+     }
+     .art{
+        grid-area: art;
+        background:red;
+        color: white;
+     }
+    </style>
+    <div class="layout">
+        <div class="Header">Header</div>
+        <div class="sidebar">sidebar</div>
+        <div class="content">content</div>
+        <div class="footer">footer</div>
+        <div class="art">art</div>
+
+
+
+
+    </div>
+</body>
+</html>
