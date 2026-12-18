@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .move{
+        animation: moving 2s ease-in infinite;
+        margin-top: 24%;
+    }
+    @keyframes moving{
+        0%{
+            transform:translateX(0%);
+        }
+        100%{
+            transform: translateX(100%);
+        }
+    }
+    .road{
+        width:100%;
+        height: 100px;
+        background: linear-gradient(black,rgb(138, 134, 134));
+
+    }
+    .img{
+        width: 300%;
+        height: 250px;
+        scale: -1 1;
+    }
+    </style>
+    <div class="move">
+        <img src="https://www.shutterstock.com/image-illustration/happy-cartoon-couple-driving-together-260nw-643046050.jpg" alt="">
+
+    </div>
+    <div class="road">
+
+    </div>
+</body>
+</html>

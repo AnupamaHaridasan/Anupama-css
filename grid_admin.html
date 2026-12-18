@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .main {
+            grid-template-rows: 100px 600px;
+            grid-template-columns: 250px 1fr;
+            display: grid;
+            grid-template-areas: "sidebar header"
+                "sidebar content";
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            height: 100vh;
+            width: 250px;
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .text {
+            margin-left: 45px;
+            padding-top: 50px;
+        }
+
+        .header {
+            grid-area: header;
+           
+            background-color: rgb(54, 54, 130);
+            color: aliceblue;
+            font-size: large;
+            padding: 20px;
+            font-size: larger;
+
+       
+
+            /* margin-bottom: 50px; */
+
+        }
+
+        .content {
+            
+            grid-area: content;
+            display: grid;
+            grid-template-columns: repeat(3, 350px);
+            grid-template-rows: repeat(3, 250px);
+            text-align: center;
+            
+            
+        }
+
+        .box {
+            
+            height: 150px;
+            width: 150px;
+            background-color: aliceblue;
+            border-radius: 25px;
+            color: black;
+            box-shadow: 0px 2px 4px;
+            margin-left: 40px;
+            margin: 40px;
+            transition: 1s ease;
+            
+        }
+         .box:hover{
+           
+         /* scale: 1.2; */
+        color: green;
+         }
+          
+
+    </style>
+    <div class="main">
+        <div class="sidebar">
+            <div class="text">
+           
+                DASH BOARD <br><br><br>
+                Home <br><br>
+                Username <br><br>
+                Settings
+                </div>
+
+            </div>
+            <div class="header">
+                Admin Panel
+            </div>
+            <!-- <div class="sidebar">DASH BOARD <br>
+            Home <br>
+Users <br>
+Settings <br>
+        </div> -->
+
+
+            <div class="content">
+                <div class="box">users</div>
+                <div class="box">order</div>
+                <div class="box">revenue</div>
+                <div class="box">products</div>
+                <div class="box">reports</div>
+                <div class="box">message</div>
+            </div>
+        </div>
+
+</body>
+
+</html>
